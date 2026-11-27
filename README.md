@@ -3,7 +3,7 @@
 • 🔭I love turning ideas into practical solutions through technology.
 
 
-#### Currently experienced with
+#### Technologies & Tools
 
 ![NVIDIA](https://img.shields.io/badge/NVIDIA-Jetson-76B900?style=flat&logo=nvidia&logoColor=white)
 ![ROS 2](https://img.shields.io/badge/ROS2-Humble-007EC6?style=flat&logo=ros&logoColor=white)
